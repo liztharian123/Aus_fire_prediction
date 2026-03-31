@@ -1,0 +1,254 @@
+{
+  "hotspots": [
+    {
+      "id": "hs_001",
+      "lat": -34.9,
+      "lng": 149.7,
+      "year": 2019,
+      "name": "Black Summer - Snowy Mountains NSW",
+      "area_ha": 650000,
+      "severity": "catastrophic",
+      "region": "NSW"
+    },
+    {
+      "id": "hs_002",
+      "lat": -36.5,
+      "lng": 149.0,
+      "year": 2019,
+      "name": "Black Summer - Far South Coast NSW",
+      "area_ha": 520000,
+      "severity": "catastrophic",
+      "region": "NSW"
+    },
+    {
+      "id": "hs_003",
+      "lat": -33.4,
+      "lng": 151.5,
+      "year": 2019,
+      "name": "Black Summer - Central Coast NSW",
+      "area_ha": 95000,
+      "severity": "extreme",
+      "region": "NSW"
+    },
+    {
+      "id": "hs_004",
+      "lat": -37.6,
+      "lng": 148.1,
+      "year": 2019,
+      "name": "Black Summer - East Gippsland VIC",
+      "area_ha": 750000,
+      "severity": "catastrophic",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_005",
+      "lat": -37.1,
+      "lng": 146.5,
+      "year": 2019,
+      "name": "Black Summer - North-East Victoria",
+      "area_ha": 280000,
+      "severity": "extreme",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_006",
+      "lat": -27.5,
+      "lng": 152.0,
+      "year": 2019,
+      "name": "Black Summer - South-East QLD",
+      "area_ha": 80000,
+      "severity": "high",
+      "region": "QLD"
+    },
+    {
+      "id": "hs_007",
+      "lat": -37.7,
+      "lng": 145.2,
+      "year": 2009,
+      "name": "Black Saturday - Kinglake VIC",
+      "area_ha": 77000,
+      "severity": "catastrophic",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_008",
+      "lat": -37.4,
+      "lng": 144.4,
+      "year": 2009,
+      "name": "Black Saturday - Marysville VIC",
+      "area_ha": 45000,
+      "severity": "catastrophic",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_009",
+      "lat": -37.8,
+      "lng": 145.5,
+      "year": 2009,
+      "name": "Black Saturday - Churchill VIC",
+      "area_ha": 30000,
+      "severity": "extreme",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_010",
+      "lat": -35.3,
+      "lng": 149.1,
+      "year": 2003,
+      "name": "Canberra Firestorm - ACT",
+      "area_ha": 160000,
+      "severity": "extreme",
+      "region": "ACT"
+    },
+    {
+      "id": "hs_011",
+      "lat": -35.1,
+      "lng": 148.9,
+      "year": 2003,
+      "name": "Canberra - Namadgi NP",
+      "area_ha": 110000,
+      "severity": "extreme",
+      "region": "ACT"
+    },
+    {
+      "id": "hs_012",
+      "lat": -38.0,
+      "lng": 145.7,
+      "year": 1983,
+      "name": "Ash Wednesday - South Gippsland VIC",
+      "area_ha": 180000,
+      "severity": "catastrophic",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_013",
+      "lat": -34.0,
+      "lng": 138.5,
+      "year": 1983,
+      "name": "Ash Wednesday - Fleurieu Peninsula SA",
+      "area_ha": 208000,
+      "severity": "catastrophic",
+      "region": "SA"
+    },
+    {
+      "id": "hs_014",
+      "lat": -37.3,
+      "lng": 143.5,
+      "year": 1983,
+      "name": "Ash Wednesday - Ballarat region VIC",
+      "area_ha": 60000,
+      "severity": "extreme",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_015",
+      "lat": -31.5,
+      "lng": 116.0,
+      "year": 2021,
+      "name": "Wooroloo Fire - Perth Hills WA",
+      "area_ha": 10600,
+      "severity": "extreme",
+      "region": "WA"
+    },
+    {
+      "id": "hs_016",
+      "lat": -34.1,
+      "lng": 116.0,
+      "year": 2021,
+      "name": "Nannup Fire - South West WA",
+      "area_ha": 7500,
+      "severity": "high",
+      "region": "WA"
+    },
+    {
+      "id": "hs_017",
+      "lat": -28.0,
+      "lng": 153.0,
+      "year": 2019,
+      "name": "Binna Burra - Lamington NP QLD",
+      "area_ha": 20000,
+      "severity": "extreme",
+      "region": "QLD"
+    },
+    {
+      "id": "hs_018",
+      "lat": -43.0,
+      "lng": 147.0,
+      "year": 2019,
+      "name": "Ralphs Fire - Tasmania",
+      "area_ha": 20000,
+      "severity": "high",
+      "region": "TAS"
+    },
+    {
+      "id": "hs_019",
+      "lat": -19.5,
+      "lng": 134.0,
+      "year": 2022,
+      "name": "Central Australia Fire - NT",
+      "area_ha": 450000,
+      "severity": "high",
+      "region": "NT"
+    },
+    {
+      "id": "hs_020",
+      "lat": -26.5,
+      "lng": 148.5,
+      "year": 2018,
+      "name": "Juandah Fire - Darling Downs QLD",
+      "area_ha": 18000,
+      "severity": "extreme",
+      "region": "QLD"
+    },
+    {
+      "id": "hs_021",
+      "lat": -32.0,
+      "lng": 115.8,
+      "year": 2011,
+      "name": "Perth Hills Fire - WA",
+      "area_ha": 1500,
+      "severity": "extreme",
+      "region": "WA"
+    },
+    {
+      "id": "hs_022",
+      "lat": -38.5,
+      "lng": 146.3,
+      "year": 2014,
+      "name": "Hazelwood Mine Fire - VIC",
+      "area_ha": 3000,
+      "severity": "high",
+      "region": "VIC"
+    },
+    {
+      "id": "hs_023",
+      "lat": -35.9,
+      "lng": 137.5,
+      "year": 2019,
+      "name": "Kangaroo Island Fire - SA",
+      "area_ha": 211000,
+      "severity": "catastrophic",
+      "region": "SA"
+    },
+    {
+      "id": "hs_024",
+      "lat": -34.7,
+      "lng": 139.0,
+      "year": 2019,
+      "name": "Adelaide Hills Fire - SA",
+      "area_ha": 25000,
+      "severity": "extreme",
+      "region": "SA"
+    },
+    {
+      "id": "hs_025",
+      "lat": -31.0,
+      "lng": 152.0,
+      "year": 2019,
+      "name": "Black Summer - Mid North Coast NSW",
+      "area_ha": 310000,
+      "severity": "catastrophic",
+      "region": "NSW"
+    }
+  ]
+}

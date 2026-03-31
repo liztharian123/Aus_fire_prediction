@@ -1,0 +1,9 @@
+backend/venv/
+backend/__pycache__/
+backend/app/**/__pycache__/
+backend/app/data/training_data.csv
+*.pyc
+*.pyo
+.env
+.DS_Store
+node_modules/
